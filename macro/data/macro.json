@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T16:18:51-05:00",
-  "updated_at_display": "31 dic 2026, 4:18 p.m. COT",
+  "updated_at": "2027-01-01T16:22:25-05:00",
+  "updated_at_display": "1 ene 2027, 4:22 p.m. COT",
   "timezone": "America/Bogota",
   "trm": {
     "value": 3466.66,
@@ -33,35 +33,35 @@
     {
       "symbol": "COLCAP",
       "name": "Índice Colombia (Colombia Index)",
-      "price": 1006.725,
-      "change_pct_1d": 0.06939713527429997,
+      "price": 1006.705,
+      "change_pct_1d": 0.005564992797892964,
       "source": "eToro",
       "instrument_id": 689,
-      "ask": 1006.78,
-      "bid": 1006.67,
+      "ask": 1006.76,
+      "bid": 1006.65,
       "etoro_symbol": "Colombia",
       "note": "CFD eToro símbolo Colombia (Colombia Index); proxy COLCAP — no es el índice BVC oficial"
     },
     {
       "symbol": "OIL",
       "name": "Oil (Non Expiry)",
-      "price": 80.47,
-      "change_pct_1d": 4.195052454345298,
+      "price": 83.3,
+      "change_pct_1d": 3.214108296075519,
       "source": "eToro",
       "instrument_id": 17,
-      "ask": 80.49,
-      "bid": 80.45,
+      "ask": 83.49,
+      "bid": 83.11,
       "note": "CFD petróleo eToro"
     },
     {
       "symbol": "GOLD",
       "name": "Gold (Non Expiry)",
-      "price": 3575.2,
-      "change_pct_1d": 1.3968262972049297,
+      "price": 3571.95,
+      "change_pct_1d": -0.11983827432885528,
       "source": "eToro",
       "instrument_id": 18,
-      "ask": 3575.3,
-      "bid": 3575.1,
+      "ask": 3576.7,
+      "bid": 3567.2,
       "note": "CFD oro eToro"
     },
     {
@@ -78,8 +78,8 @@
     {
       "symbol": "VIX",
       "name": "Cboe Volatility Index",
-      "price": 17.54,
-      "change_pct_1d": 4.27,
+      "price": 17.69,
+      "change_pct_1d": 0,
       "source": "Yahoo Finance (público)",
       "instrument_id": null,
       "optional": true
